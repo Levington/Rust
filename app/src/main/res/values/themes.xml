@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Rust Dark Theme -->
+    <style name="Base.Theme.RustApp" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/rust_orange</item>
+        <item name="colorPrimaryVariant">@color/rust_brown</item>
+        <item name="colorOnPrimary">@color/rust_text_primary</item>
+        <item name="colorSecondary">@color/rust_light_orange</item>
+        <item name="colorSecondaryVariant">@color/rust_gray</item>
+        <item name="colorOnSecondary">@color/rust_text_primary</item>
+        <item name="android:colorBackground">@color/rust_dark_bg</item>
+        <item name="colorSurface">@color/rust_darker_bg</item>
+        <item name="colorOnBackground">@color/rust_text_primary</item>
+        <item name="colorOnSurface">@color/rust_text_primary</item>
+        <item name="android:statusBarColor">@color/rust_darker_bg</item>
+        <item name="android:navigationBarColor">@color/rust_darker_bg</item>
+    </style>
+
+    <style name="Theme.RustApp" parent="Base.Theme.RustApp" />
+</resources>

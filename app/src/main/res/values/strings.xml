@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">Rust</string>
+    
+    <!-- Tab titles -->
+    <string name="tab_home">Главная</string>
+    <string name="tab_weapons">Оружие</string>
+    <string name="tab_clothing">Одежда</string>
+    <string name="tab_servers">Сервера</string>
+    
+    <!-- Home Fragment -->
+    <string name="home_title">Добро пожаловать в Rust</string>
+    <string name="home_subtitle">Справочник по игре</string>
+    <string name="home_servers">Сервера</string>
+    <string name="home_online">Игроков онлайн</string>
+    <string name="home_stats">Статистика</string>
+    
+    <!-- Weapons Fragment -->
+    <string name="weapons_title">Арсенал оружия</string>
+    <string name="weapons_assault">Штурмовое</string>
+    <string name="weapons_melee">Ближний бой</string>
+    <string name="weapons_ranged">Дальний бой</string>
+    <string name="weapons_explosive">Взрывчатка</string>
+    <string name="add_weapon_image">Добавить изображение</string>
+    
+    <!-- Clothing Fragment -->
+    <string name="clothing_title">Одежда и броня</string>
+    <string name="clothing_armor">Броня</string>
+    <string name="clothing_casual">Обычная</string>
+    <string name="clothing_protection">Защита</string>
+    <string name="add_clothing_image">Добавить изображение</string>
+    
+    <!-- Servers Fragment -->
+    <string name="servers_title">Сервера Rust</string>
+    <string name="servers_official">Официальные</string>
+    <string name="servers_community">Сообщество</string>
+    <string name="servers_modded">Модифицированные</string>
+    <string name="server_online">Онлайн</string>
+    <string name="server_players">игроков</string>
+    <string name="server_refresh">Обновить</string>
+</resources>

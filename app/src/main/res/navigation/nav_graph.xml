@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.example.myapplication.HomeFragment"
+        android:label="@string/tab_home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/navigation_weapons"
+        android:name="com.example.myapplication.WeaponsFragment"
+        android:label="@string/tab_weapons"
+        tools:layout="@layout/fragment_weapons" />
+
+    <fragment
+        android:id="@+id/navigation_clothing"
+        android:name="com.example.myapplication.ClothingFragment"
+        android:label="@string/tab_clothing"
+        tools:layout="@layout/fragment_clothing" />
+
+    <fragment
+        android:id="@+id/navigation_servers"
+        android:name="com.example.myapplication.ServersFragment"
+        android:label="@string/tab_servers"
+        tools:layout="@layout/fragment_servers" />
+
+</navigation>
